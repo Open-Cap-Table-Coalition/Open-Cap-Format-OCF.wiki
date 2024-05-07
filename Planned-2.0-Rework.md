@@ -27,9 +27,9 @@ As discussed in PR #397, we want to refactor our equity structure so that we are
 
 Where a warrant provides a quantity, we want to add a validation to require a quantity_source. This is currently a breaking change and has not been implemented.
 
-### Require `Early_Exercisable` Prop on Equity Comp Issuance
+### Require `early_exercisable` Prop on Equity Comp Issuance
 
-We added an early_exercisable` field on our Plan Security issuances. It's an optional boolean field but ideally should be required and just set it to False rather than omit it if it's not True. This is a breaking change, however, so this was postponed to v2.
+We added an `early_exercisable` field on our Plan Security Issuances. It's an optional boolean field but ideally should be required and just set it to False rather than omit it if it's not True. This is a breaking change, however, so this was postponed to v2.
 
 # Breaking Change Tracking
 
